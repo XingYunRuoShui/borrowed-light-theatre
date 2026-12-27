@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="color-scheme" content="light">
+<title>借影班 · 八拍皮影戏</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100dvh;display:flex;align-items:center;justify-content:center;background:#11292a;color:#faefcc;overflow-x:hidden;font:16px/1.55 system-ui,sans-serif}
+main{width:min(100vw,160dvh,1700px);position:relative}canvas{display:block;width:100%;height:auto;aspect-ratio:8/5;touch-action:manipulation;user-select:none}canvas:focus{outline:0}canvas:focus-visible{outline:3px solid #ffc572;outline-offset:-4px}details{position:absolute;left:0;background:#fcedc8;color:#15383a;padding:10px 14px;width:100%;top:100%;font-size:16px}
+#announce{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}#rotate{display:none}dialog{max-width:95vw;color:#15383a;background:#fff1cf;border:none}dialog::backdrop{background:#102329cf}button,select{font:inherit;padding:9px 16px;background:#fff5dd;border:1px solid #b79057;border-radius:5px;cursor:pointer;color:#11292a}
+@media (max-aspect-ratio:5/6){body{display:block;padding:12px 0 30px}#rotate{display:block;margin:0 15px 10px;font-size:14px;color:#efdaaa}#compact{display:block!important;margin:11px 14px}#compact div{display:flex;align-items:center;gap:10px;margin-top:9px}#compact button{flex:1}#compact select{width:100%}#compact span{min-width:40px}#compact p{font-size:14px;color:#ffdea3}}
+</style></head>
+<body><main><div id="rotate">横过屏幕看全景，或用下方的大按钮拨轮。</div><canvas width="1536" height="960" tabindex="0" role="application" aria-label="借影班。按数字一到三选角，左右键拨轮，R 换向，U 撤回，H 要提示，空格走戏，问号查看玩法。"></canvas><div id="announce" role="status" aria-live="polite"></div>
+<section id="compact" style="display:none"><select aria-label="选择一出戏"></select><p id="mobileText"></p><div id="mobileRows" style="display:block"></div><div><button data-id="undo">撤回</button><button data-id="hint">问一步</button><button data-id="play">走戏</button></div><div><button data-id="find">未齐拍</button><button data-id="next">下一出</button><button data-id="reset">重排</button></div></section>
+<noscript>请启用浏览器脚本以显示皮影。</noscript></main>
+<script src="../shared/bills.js"></script><script src="../shared/paper.js"></script><script src="score.js"></script><script src="paint.js"></script><script src="play.js"></script>
+</body></html>

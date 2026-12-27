@@ -1,0 +1,9 @@
+PASS A Sheet and chapter count
+PASS B Circular tape and reverse
+PASS C Occlusion and order reversal with blanks
+PASS D Direct links, no propagation and no duplicate action
+PASS E Visible matching, no answer-key gate
+PASS F Cue, cursor and actions kept independent
+PASS G Save, restore and reject invalid tape atomically
+PASS H Eight actual performances
+8 groups / 42 prescribed moves / 8 chapters
